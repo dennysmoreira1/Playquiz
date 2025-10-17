@@ -1,0 +1,2402 @@
+[
+    {
+        "id": 1,
+        "type": "frontend",
+        "question": "¿Qué etiqueta HTML se usa para incluir JavaScript externo?",
+        "options": [
+            "<script src='...'></script>",
+            "<js src='...'></js>",
+            "<javascript>",
+            "<code>"
+        ],
+        "answer": "<script src='...'></script>"
+    },
+    {
+        "id": 2,
+        "type": "frontend",
+        "question": "¿Cuál es la forma correcta de declarar una variable en ES6?",
+        "options": [
+            "var x = 5",
+            "let x = 5",
+            "const x = 5",
+            "Todas las anteriores"
+        ],
+        "answer": "Todas las anteriores"
+    },
+    {
+        "id": 3,
+        "type": "frontend",
+        "question": "¿Qué método de array devuelve un nuevo array con los elementos transformados?",
+        "options": [
+            "map()",
+            "filter()",
+            "reduce()",
+            "forEach()"
+        ],
+        "answer": "map()"
+    },
+    {
+        "id": 4,
+        "type": "frontend",
+        "question": "¿Cuál es la propiedad CSS para centrar un elemento con flexbox?",
+        "options": [
+            "justify-content: center",
+            "align-items: center",
+            "center: true",
+            "A y B son correctas"
+        ],
+        "answer": "A y B son correctas"
+    },
+    {
+        "id": 5,
+        "type": "frontend",
+        "question": "¿Qué hook de React se usa para manejar efectos secundarios?",
+        "options": [
+            "useState",
+            "useEffect",
+            "useContext",
+            "useMemo"
+        ],
+        "answer": "useEffect"
+    },
+    {
+        "id": 6,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre '==' y '===' en JavaScript?",
+        "options": [
+            "No hay diferencia",
+            "=== compara tipo y valor",
+            "== es más estricto",
+            "=== solo compara números"
+        ],
+        "answer": "=== compara tipo y valor"
+    },
+    {
+        "id": 7,
+        "type": "frontend",
+        "question": "¿Qué significa DOM?",
+        "options": [
+            "Document Object Model",
+            "Data Object Management",
+            "Dynamic Object Method",
+            "Document Oriented Model"
+        ],
+        "answer": "Document Object Model"
+    },
+    {
+        "id": 8,
+        "type": "frontend",
+        "question": "¿Cuál es la forma correcta de agregar una clase CSS con JavaScript?",
+        "options": [
+            "element.className = 'clase'",
+            "element.classList.add('clase')",
+            "element.addClass('clase')",
+            "A y B son correctas"
+        ],
+        "answer": "A y B son correctas"
+    },
+    {
+        "id": 9,
+        "type": "frontend",
+        "question": "¿Qué es un closure en JavaScript?",
+        "options": [
+            "Una función que cierra el navegador",
+            "Una función que recuerda su ámbito léxico",
+            "Un tipo de loop",
+            "Un método de array"
+        ],
+        "answer": "Una función que recuerda su ámbito léxico"
+    },
+    {
+        "id": 10,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de 'key' en una lista de React?",
+        "options": [
+            "Para estilo",
+            "Para identificar elementos únicos",
+            "Para encriptación",
+            "No tiene propósito"
+        ],
+        "answer": "Para identificar elementos únicos"
+    },
+    {
+        "id": 11,
+        "type": "frontend",
+        "question": "¿Qué evento se dispara cuando se envía un formulario?",
+        "options": [
+            "click",
+            "submit",
+            "send",
+            "form"
+        ],
+        "answer": "submit"
+    },
+    {
+        "id": 12,
+        "type": "frontend",
+        "question": "¿Cuál es la sintaxis correcta para una arrow function?",
+        "options": [
+            "function() => {}",
+            "() => {}",
+            "=> () {}",
+            "arrow function() {}"
+        ],
+        "answer": "() => {}"
+    },
+    {
+        "id": 13,
+        "type": "frontend",
+        "question": "¿Qué propiedad CSS controla el espaciado interno de un elemento?",
+        "options": [
+            "margin",
+            "padding",
+            "spacing",
+            "inner"
+        ],
+        "answer": "padding"
+    },
+    {
+        "id": 14,
+        "type": "frontend",
+        "question": "¿Cuál es el método para convertir un string a número en JavaScript?",
+        "options": [
+            "parseInt()",
+            "toNumber()",
+            "convertNumber()",
+            "string.number()"
+        ],
+        "answer": "parseInt()"
+    },
+    {
+        "id": 15,
+        "type": "frontend",
+        "question": "¿Qué es localStorage?",
+        "options": [
+            "Una base de datos",
+            "Almacenamiento del navegador",
+            "Un servidor local",
+            "Un tipo de cookie"
+        ],
+        "answer": "Almacenamiento del navegador"
+    },
+    {
+        "id": 16,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre display: none y visibility: hidden?",
+        "options": [
+            "No hay diferencia",
+            "display: none no ocupa espacio",
+            "visibility: hidden elimina el elemento",
+            "Son lo mismo"
+        ],
+        "answer": "display: none no ocupa espacio"
+    },
+    {
+        "id": 17,
+        "type": "frontend",
+        "question": "¿Qué método se usa para hacer peticiones HTTP en JavaScript moderno?",
+        "options": [
+            "ajax()",
+            "fetch()",
+            "http()",
+            "request()"
+        ],
+        "answer": "fetch()"
+    },
+    {
+        "id": 18,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de async/await?",
+        "options": [
+            "Hacer código síncrono",
+            "Manejar promesas de forma más legible",
+            "Acelerar el código",
+            "Crear loops"
+        ],
+        "answer": "Manejar promesas de forma más legible"
+    },
+    {
+        "id": 19,
+        "type": "frontend",
+        "question": "¿Qué etiqueta HTML5 se usa para contenido autónomo?",
+        "options": [
+            "<div>",
+            "<article>",
+            "<section>",
+            "<content>"
+        ],
+        "answer": "<article>"
+    },
+    {
+        "id": 20,
+        "type": "frontend",
+        "question": "¿Cuál es la forma correcta de importar un componente en React?",
+        "options": [
+            "import Component from './Component'",
+            "require('./Component')",
+            "include Component",
+            "use Component"
+        ],
+        "answer": "import Component from './Component'"
+    },
+    {
+        "id": 21,
+        "type": "frontend",
+        "question": "¿Qué es el Virtual DOM en React?",
+        "options": [
+            "Un DOM falso",
+            "Una representación en memoria del DOM",
+            "Un navegador virtual",
+            "Un servidor DOM"
+        ],
+        "answer": "Una representación en memoria del DOM"
+    },
+    {
+        "id": 22,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de preventDefault()?",
+        "options": [
+            "Prevenir errores",
+            "Detener el comportamiento por defecto",
+            "Prevenir bugs",
+            "Detener la ejecución"
+        ],
+        "answer": "Detener el comportamiento por defecto"
+    },
+    {
+        "id": 23,
+        "type": "frontend",
+        "question": "¿Qué es Webpack?",
+        "options": [
+            "Un framework",
+            "Un bundler de módulos",
+            "Una librería",
+            "Un servidor"
+        ],
+        "answer": "Un bundler de módulos"
+    },
+    {
+        "id": 24,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre let y const?",
+        "options": [
+            "No hay diferencia",
+            "const no puede ser reasignada",
+            "let es más rápido",
+            "const es para números"
+        ],
+        "answer": "const no puede ser reasignada"
+    },
+    {
+        "id": 25,
+        "type": "frontend",
+        "question": "¿Qué método de array elimina el último elemento?",
+        "options": [
+            "pop()",
+            "shift()",
+            "splice()",
+            "delete()"
+        ],
+        "answer": "pop()"
+    },
+    {
+        "id": 26,
+        "type": "frontend",
+        "question": "¿Cuál es el operador de propagación en JavaScript?",
+        "options": [
+            "...",
+            "***",
+            "+++",
+            "...>"
+        ],
+        "answer": "..."
+    },
+    {
+        "id": 27,
+        "type": "frontend",
+        "question": "¿Qué es JSX?",
+        "options": [
+            "JavaScript XML",
+            "Java Syntax Extension",
+            "JSON Extended",
+            "JavaScript Export"
+        ],
+        "answer": "JavaScript XML"
+    },
+    {
+        "id": 28,
+        "type": "frontend",
+        "question": "¿Cuál es el método para agregar un elemento al final de un array?",
+        "options": [
+            "push()",
+            "add()",
+            "append()",
+            "insert()"
+        ],
+        "answer": "push()"
+    },
+    {
+        "id": 29,
+        "type": "frontend",
+        "question": "¿Qué es SASS?",
+        "options": [
+            "Un framework JS",
+            "Un preprocesador CSS",
+            "Una base de datos",
+            "Un servidor"
+        ],
+        "answer": "Un preprocesador CSS"
+    },
+    {
+        "id": 30,
+        "type": "frontend",
+        "question": "¿Cuál es el valor por defecto de position en CSS?",
+        "options": [
+            "absolute",
+            "relative",
+            "static",
+            "fixed"
+        ],
+        "answer": "static"
+    },
+    {
+        "id": 31,
+        "type": "frontend",
+        "question": "¿Qué hook se usa para gestionar el estado en React?",
+        "options": [
+            "useState",
+            "useEffect",
+            "useContext",
+            "useReducer"
+        ],
+        "answer": "useState"
+    },
+    {
+        "id": 32,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre null y undefined?",
+        "options": [
+            "Son lo mismo",
+            "null es asignado, undefined no inicializado",
+            "undefined es un error",
+            "null es más rápido"
+        ],
+        "answer": "null es asignado, undefined no inicializado"
+    },
+    {
+        "id": 33,
+        "type": "frontend",
+        "question": "¿Qué es el event bubbling?",
+        "options": [
+            "Un tipo de animación",
+            "Propagación de eventos hacia arriba en el DOM",
+            "Un error común",
+            "Un método de array"
+        ],
+        "answer": "Propagación de eventos hacia arriba en el DOM"
+    },
+    {
+        "id": 34,
+        "type": "frontend",
+        "question": "¿Cuál es el método para seleccionar un elemento por ID?",
+        "options": [
+            "document.getElementById()",
+            "document.querySelector()",
+            "A y B son correctas",
+            "document.selectId()"
+        ],
+        "answer": "A y B son correctas"
+    },
+    {
+        "id": 35,
+        "type": "frontend",
+        "question": "¿Qué es TypeScript?",
+        "options": [
+            "Un framework",
+            "JavaScript con tipos estáticos",
+            "Un nuevo lenguaje",
+            "Una librería"
+        ],
+        "answer": "JavaScript con tipos estáticos"
+    },
+    {
+        "id": 36,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de z-index en CSS?",
+        "options": [
+            "Tamaño del elemento",
+            "Orden de apilamiento",
+            "Posición horizontal",
+            "Color"
+        ],
+        "answer": "Orden de apilamiento"
+    },
+    {
+        "id": 37,
+        "type": "frontend",
+        "question": "¿Qué método convierte un array en string?",
+        "options": [
+            "toString()",
+            "join()",
+            "stringify()",
+            "A y B son correctas"
+        ],
+        "answer": "A y B son correctas"
+    },
+    {
+        "id": 38,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre var y let?",
+        "options": [
+            "No hay diferencia",
+            "let tiene scope de bloque",
+            "var es más moderno",
+            "let es más lento"
+        ],
+        "answer": "let tiene scope de bloque"
+    },
+    {
+        "id": 39,
+        "type": "frontend",
+        "question": "¿Qué es el hoisting en JavaScript?",
+        "options": [
+            "Un tipo de hosting",
+            "Elevación de declaraciones",
+            "Un error",
+            "Un método de optimización"
+        ],
+        "answer": "Elevación de declaraciones"
+    },
+    {
+        "id": 40,
+        "type": "frontend",
+        "question": "¿Cuál es el método para copiar un objeto en JavaScript?",
+        "options": [
+            "Object.assign()",
+            "spread operator",
+            "JSON.parse(JSON.stringify())",
+            "Todas las anteriores"
+        ],
+        "answer": "Todas las anteriores"
+    },
+    {
+        "id": 41,
+        "type": "frontend",
+        "question": "¿Qué es Flexbox?",
+        "options": [
+            "Un framework",
+            "Un modelo de layout CSS",
+            "Una librería JS",
+            "Un tipo de grid"
+        ],
+        "answer": "Un modelo de layout CSS"
+    },
+    {
+        "id": 42,
+        "type": "frontend",
+        "question": "¿Cuál es el método para redondear un número hacia arriba?",
+        "options": [
+            "Math.round()",
+            "Math.ceil()",
+            "Math.floor()",
+            "Math.up()"
+        ],
+        "answer": "Math.ceil()"
+    },
+    {
+        "id": 43,
+        "type": "frontend",
+        "question": "¿Qué es una Promise en JavaScript?",
+        "options": [
+            "Una promesa literal",
+            "Un objeto para operaciones asíncronas",
+            "Un tipo de variable",
+            "Un método de array"
+        ],
+        "answer": "Un objeto para operaciones asíncronas"
+    },
+    {
+        "id": 44,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de useMemo en React?",
+        "options": [
+            "Guardar estado",
+            "Memorizar valores calculados",
+            "Manejar efectos",
+            "Crear contexto"
+        ],
+        "answer": "Memorizar valores calculados"
+    },
+    {
+        "id": 45,
+        "type": "frontend",
+        "question": "¿Qué es el CSS Grid?",
+        "options": [
+            "Un framework",
+            "Un sistema de layout bidimensional",
+            "Una librería",
+            "Un preprocesador"
+        ],
+        "answer": "Un sistema de layout bidimensional"
+    },
+    {
+        "id": 46,
+        "type": "frontend",
+        "question": "¿Cuál es el método para filtrar elementos de un array?",
+        "options": [
+            "filter()",
+            "map()",
+            "reduce()",
+            "find()"
+        ],
+        "answer": "filter()"
+    },
+    {
+        "id": 47,
+        "type": "frontend",
+        "question": "¿Qué es REST API?",
+        "options": [
+            "Una base de datos",
+            "Un estilo de arquitectura para APIs",
+            "Un framework",
+            "Un protocolo"
+        ],
+        "answer": "Un estilo de arquitectura para APIs"
+    },
+    {
+        "id": 48,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre sessionStorage y localStorage?",
+        "options": [
+            "No hay diferencia",
+            "sessionStorage se borra al cerrar el navegador",
+            "localStorage es más rápido",
+            "Son lo mismo"
+        ],
+        "answer": "sessionStorage se borra al cerrar el navegador"
+    },
+    {
+        "id": 49,
+        "type": "frontend",
+        "question": "¿Qué es webpack-dev-server?",
+        "options": [
+            "Un servidor de producción",
+            "Un servidor de desarrollo con hot reload",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Un servidor de desarrollo con hot reload"
+    },
+    {
+        "id": 50,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de useCallback en React?",
+        "options": [
+            "Guardar estado",
+            "Memorizar funciones",
+            "Manejar efectos",
+            "Crear contexto"
+        ],
+        "answer": "Memorizar funciones"
+    },
+    {
+        "id": 51,
+        "type": "frontend",
+        "question": "¿Qué es CORS?",
+        "options": [
+            "Un framework",
+            "Cross-Origin Resource Sharing",
+            "Un método HTTP",
+            "Una base de datos"
+        ],
+        "answer": "Cross-Origin Resource Sharing"
+    },
+    {
+        "id": 52,
+        "type": "frontend",
+        "question": "¿Cuál es el método para encontrar un elemento en un array?",
+        "options": [
+            "find()",
+            "search()",
+            "locate()",
+            "get()"
+        ],
+        "answer": "find()"
+    },
+    {
+        "id": 53,
+        "type": "frontend",
+        "question": "¿Qué es npm?",
+        "options": [
+            "Node Package Manager",
+            "New Project Manager",
+            "Node Programming Module",
+            "Network Package Manager"
+        ],
+        "answer": "Node Package Manager"
+    },
+    {
+        "id": 54,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre innerHTML y textContent?",
+        "options": [
+            "No hay diferencia",
+            "innerHTML interpreta HTML",
+            "textContent es más rápido",
+            "B y C son correctas"
+        ],
+        "answer": "B y C son correctas"
+    },
+    {
+        "id": 55,
+        "type": "frontend",
+        "question": "¿Qué es Babel?",
+        "options": [
+            "Un framework",
+            "Un transpilador de JavaScript",
+            "Una librería",
+            "Un servidor"
+        ],
+        "answer": "Un transpilador de JavaScript"
+    },
+    {
+        "id": 56,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de useContext en React?",
+        "options": [
+            "Guardar estado",
+            "Acceder al contexto",
+            "Manejar efectos",
+            "Memorizar valores"
+        ],
+        "answer": "Acceder al contexto"
+    },
+    {
+        "id": 57,
+        "type": "frontend",
+        "question": "¿Qué es el destructuring en JavaScript?",
+        "options": [
+            "Destruir objetos",
+            "Extraer valores de arrays/objetos",
+            "Eliminar variables",
+            "Un método de array"
+        ],
+        "answer": "Extraer valores de arrays/objetos"
+    },
+    {
+        "id": 58,
+        "type": "frontend",
+        "question": "¿Cuál es el método HTTP para obtener datos?",
+        "options": [
+            "POST",
+            "GET",
+            "PUT",
+            "DELETE"
+        ],
+        "answer": "GET"
+    },
+    {
+        "id": 59,
+        "type": "frontend",
+        "question": "¿Qué es Redux?",
+        "options": [
+            "Un framework",
+            "Una librería de gestión de estado",
+            "Un bundler",
+            "Un servidor"
+        ],
+        "answer": "Una librería de gestión de estado"
+    },
+    {
+        "id": 60,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre slice() y splice()?",
+        "options": [
+            "No hay diferencia",
+            "splice() modifica el array original",
+            "slice() es más rápido",
+            "Son lo mismo"
+        ],
+        "answer": "splice() modifica el array original"
+    },
+    {
+        "id": 61,
+        "type": "frontend",
+        "question": "¿Qué es SPA (Single Page Application)?",
+        "options": [
+            "Una página simple",
+            "Una aplicación de una sola página",
+            "Un servidor",
+            "Un framework"
+        ],
+        "answer": "Una aplicación de una sola página"
+    },
+    {
+        "id": 62,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de useReducer en React?",
+        "options": [
+            "Reducir el tamaño",
+            "Gestionar estado complejo",
+            "Reducir renders",
+            "Optimizar performance"
+        ],
+        "answer": "Gestionar estado complejo"
+    },
+    {
+        "id": 63,
+        "type": "frontend",
+        "question": "¿Qué es Vite?",
+        "options": [
+            "Un framework",
+            "Una herramienta de build rápida",
+            "Una librería",
+            "Un servidor"
+        ],
+        "answer": "Una herramienta de build rápida"
+    },
+    {
+        "id": 64,
+        "type": "frontend",
+        "question": "¿Cuál es el método para unir dos arrays?",
+        "options": [
+            "concat()",
+            "join()",
+            "merge()",
+            "combine()"
+        ],
+        "answer": "concat()"
+    },
+    {
+        "id": 65,
+        "type": "frontend",
+        "question": "¿Qué es el CSS Box Model?",
+        "options": [
+            "Un framework",
+            "El modelo de caja para elementos",
+            "Una librería",
+            "Un tipo de grid"
+        ],
+        "answer": "El modelo de caja para elementos"
+    },
+    {
+        "id": 66,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre map() y forEach()?",
+        "options": [
+            "No hay diferencia",
+            "map() retorna un nuevo array",
+            "forEach() es más rápido",
+            "Son lo mismo"
+        ],
+        "answer": "map() retorna un nuevo array"
+    },
+    {
+        "id": 67,
+        "type": "frontend",
+        "question": "¿Qué es Next.js?",
+        "options": [
+            "Un framework de React",
+            "Una librería de estado",
+            "Un bundler",
+            "Una base de datos"
+        ],
+        "answer": "Un framework de React"
+    },
+    {
+        "id": 68,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de useRef en React?",
+        "options": [
+            "Guardar referencias",
+            "Gestionar estado",
+            "Manejar efectos",
+            "Crear contexto"
+        ],
+        "answer": "Guardar referencias"
+    },
+    {
+        "id": 69,
+        "type": "frontend",
+        "question": "¿Qué es JSON?",
+        "options": [
+            "JavaScript Object Notation",
+            "Java Standard Object Notation",
+            "JSON Syntax Object Name",
+            "JavaScript Online Notation"
+        ],
+        "answer": "JavaScript Object Notation"
+    },
+    {
+        "id": 70,
+        "type": "frontend",
+        "question": "¿Cuál es el método para ordenar un array?",
+        "options": [
+            "sort()",
+            "order()",
+            "arrange()",
+            "organize()"
+        ],
+        "answer": "sort()"
+    },
+    {
+        "id": 71,
+        "type": "frontend",
+        "question": "¿Qué es Tailwind CSS?",
+        "options": [
+            "Un framework JS",
+            "Un framework CSS utility-first",
+            "Un preprocesador",
+            "Una librería"
+        ],
+        "answer": "Un framework CSS utility-first"
+    },
+    {
+        "id": 72,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre push() y unshift()?",
+        "options": [
+            "No hay diferencia",
+            "unshift() agrega al inicio",
+            "push() es más rápido",
+            "Son lo mismo"
+        ],
+        "answer": "unshift() agrega al inicio"
+    },
+    {
+        "id": 73,
+        "type": "frontend",
+        "question": "¿Qué es el Event Loop en JavaScript?",
+        "options": [
+            "Un tipo de loop",
+            "El mecanismo de concurrencia",
+            "Un método de array",
+            "Un framework"
+        ],
+        "answer": "El mecanismo de concurrencia"
+    },
+    {
+        "id": 74,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de props en React?",
+        "options": [
+            "Guardar estado",
+            "Pasar datos entre componentes",
+            "Manejar efectos",
+            "Crear contexto"
+        ],
+        "answer": "Pasar datos entre componentes"
+    },
+    {
+        "id": 75,
+        "type": "frontend",
+        "question": "¿Qué es Media Query en CSS?",
+        "options": [
+            "Una base de datos",
+            "Una técnica para diseño responsivo",
+            "Un framework",
+            "Una librería"
+        ],
+        "answer": "Una técnica para diseño responsivo"
+    },
+    {
+        "id": 76,
+        "type": "frontend",
+        "question": "¿Cuál es el método para reducir un array a un solo valor?",
+        "options": [
+            "reduce()",
+            "minimize()",
+            "combine()",
+            "merge()"
+        ],
+        "answer": "reduce()"
+    },
+    {
+        "id": 77,
+        "type": "frontend",
+        "question": "¿Qué es PWA?",
+        "options": [
+            "Progressive Web App",
+            "Personal Web Application",
+            "Public Web Access",
+            "Protected Web App"
+        ],
+        "answer": "Progressive Web App"
+    },
+    {
+        "id": 78,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre == y === en comparaciones?",
+        "options": [
+            "No hay diferencia",
+            "=== es más estricto con tipos",
+            "== es más rápido",
+            "Son lo mismo"
+        ],
+        "answer": "=== es más estricto con tipos"
+    },
+    {
+        "id": 79,
+        "type": "frontend",
+        "question": "¿Qué es Vue.js?",
+        "options": [
+            "Un framework progresivo de JavaScript",
+            "Una librería de estado",
+            "Un bundler",
+            "Un servidor"
+        ],
+        "answer": "Un framework progresivo de JavaScript"
+    },
+    {
+        "id": 80,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de componentDidMount en React?",
+        "options": [
+            "Montar el DOM",
+            "Ejecutar código después del montaje",
+            "Crear componentes",
+            "Actualizar estado"
+        ],
+        "answer": "Ejecutar código después del montaje"
+    },
+    {
+        "id": 81,
+        "type": "frontend",
+        "question": "¿Qué es WebSocket?",
+        "options": [
+            "Un tipo de HTTP",
+            "Un protocolo de comunicación bidireccional",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Un protocolo de comunicación bidireccional"
+    },
+    {
+        "id": 82,
+        "type": "frontend",
+        "question": "¿Cuál es el método para verificar si un array incluye un elemento?",
+        "options": [
+            "includes()",
+            "contains()",
+            "has()",
+            "exists()"
+        ],
+        "answer": "includes()"
+    },
+    {
+        "id": 83,
+        "type": "frontend",
+        "question": "¿Qué es Git?",
+        "options": [
+            "Un lenguaje",
+            "Un sistema de control de versiones",
+            "Un framework",
+            "Una base de datos"
+        ],
+        "answer": "Un sistema de control de versiones"
+    },
+    {
+        "id": 84,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre margin y padding?",
+        "options": [
+            "No hay diferencia",
+            "margin es externo, padding interno",
+            "padding es más grande",
+            "Son lo mismo"
+        ],
+        "answer": "margin es externo, padding interno"
+    },
+    {
+        "id": 85,
+        "type": "frontend",
+        "question": "¿Qué es ESLint?",
+        "options": [
+            "Un framework",
+            "Una herramienta de linting",
+            "Un bundler",
+            "Un servidor"
+        ],
+        "answer": "Una herramienta de linting"
+    },
+    {
+        "id": 86,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de React.memo()?",
+        "options": [
+            "Guardar datos",
+            "Optimizar renders",
+            "Crear componentes",
+            "Manejar estado"
+        ],
+        "answer": "Optimizar renders"
+    },
+    {
+        "id": 87,
+        "type": "frontend",
+        "question": "¿Qué es CSS-in-JS?",
+        "options": [
+            "Un error",
+            "Una técnica para escribir CSS en JavaScript",
+            "Un framework",
+            "Un preprocesador"
+        ],
+        "answer": "Una técnica para escribir CSS en JavaScript"
+    },
+    {
+        "id": 88,
+        "type": "frontend",
+        "question": "¿Cuál es el método para invertir un array?",
+        "options": [
+            "reverse()",
+            "invert()",
+            "flip()",
+            "backwards()"
+        ],
+        "answer": "reverse()"
+    },
+    {
+        "id": 89,
+        "type": "frontend",
+        "question": "¿Qué es Axios?",
+        "options": [
+            "Un framework",
+            "Una librería HTTP",
+            "Un bundler",
+            "Una base de datos"
+        ],
+        "answer": "Una librería HTTP"
+    },
+    {
+        "id": 90,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre sync y async?",
+        "options": [
+            "No hay diferencia",
+            "async permite operaciones no bloqueantes",
+            "sync es más rápido",
+            "Son lo mismo"
+        ],
+        "answer": "async permite operaciones no bloqueantes"
+    },
+    {
+        "id": 91,
+        "type": "frontend",
+        "question": "¿Qué es Bootstrap?",
+        "options": [
+            "Un framework CSS",
+            "Una librería JS",
+            "Un bundler",
+            "Un servidor"
+        ],
+        "answer": "Un framework CSS"
+    },
+    {
+        "id": 92,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de lazy loading?",
+        "options": [
+            "Ser flojo",
+            "Cargar recursos bajo demanda",
+            "Acelerar el código",
+            "Reducir memoria"
+        ],
+        "answer": "Cargar recursos bajo demanda"
+    },
+    {
+        "id": 93,
+        "type": "frontend",
+        "question": "¿Qué es el Shadow DOM?",
+        "options": [
+            "Un DOM oscuro",
+            "Encapsulación de DOM y estilos",
+            "Un tipo de DOM",
+            "Un framework"
+        ],
+        "answer": "Encapsulación de DOM y estilos"
+    },
+    {
+        "id": 94,
+        "type": "frontend",
+        "question": "¿Cuál es el método para obtener la longitud de un array?",
+        "options": [
+            "length",
+            "size()",
+            "count()",
+            "total()"
+        ],
+        "answer": "length"
+    },
+    {
+        "id": 95,
+        "type": "frontend",
+        "question": "¿Qué es React Router?",
+        "options": [
+            "Un servidor",
+            "Una librería de enrutamiento",
+            "Un framework",
+            "Una base de datos"
+        ],
+        "answer": "Una librería de enrutamiento"
+    },
+    {
+        "id": 96,
+        "type": "frontend",
+        "question": "¿Cuál es la diferencia entre class y className en React?",
+        "options": [
+            "No hay diferencia",
+            "className es la propiedad de JSX",
+            "class es más moderno",
+            "Son lo mismo"
+        ],
+        "answer": "className es la propiedad de JSX"
+    },
+    {
+        "id": 97,
+        "type": "frontend",
+        "question": "¿Qué es debouncing?",
+        "options": [
+            "Un tipo de animación",
+            "Retrasar la ejecución de una función",
+            "Un método de array",
+            "Un framework"
+        ],
+        "answer": "Retrasar la ejecución de una función"
+    },
+    {
+        "id": 98,
+        "type": "frontend",
+        "question": "¿Cuál es el método para crear un array de números secuenciales?",
+        "options": [
+            "Array.from()",
+            "Array.create()",
+            "Array.sequence()",
+            "new Array()"
+        ],
+        "answer": "Array.from()"
+    },
+    {
+        "id": 99,
+        "type": "frontend",
+        "question": "¿Qué es Service Worker?",
+        "options": [
+            "Un trabajador",
+            "Un script que corre en background",
+            "Un servidor",
+            "Un framework"
+        ],
+        "answer": "Un script que corre en background"
+    },
+    {
+        "id": 100,
+        "type": "frontend",
+        "question": "¿Cuál es el propósito de React Fragments?",
+        "options": [
+            "Fragmentar código",
+            "Agrupar elementos sin nodo extra",
+            "Optimizar performance",
+            "Crear componentes"
+        ],
+        "answer": "Agrupar elementos sin nodo extra"
+    },
+    {
+        "id": 101,
+        "type": "backend",
+        "question": "¿Qué es Node.js?",
+        "options": [
+            "Un framework",
+            "Un runtime de JavaScript",
+            "Una base de datos",
+            "Un lenguaje"
+        ],
+        "answer": "Un runtime de JavaScript"
+    },
+    {
+        "id": 102,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de Express.js?",
+        "options": [
+            "Hacer express delivery",
+            "Framework web para Node.js",
+            "Una base de datos",
+            "Un bundler"
+        ],
+        "answer": "Framework web para Node.js"
+    },
+    {
+        "id": 103,
+        "type": "backend",
+        "question": "¿Qué es REST?",
+        "options": [
+            "Descansar",
+            "Representational State Transfer",
+            "Un protocolo",
+            "Una base de datos"
+        ],
+        "answer": "Representational State Transfer"
+    },
+    {
+        "id": 104,
+        "type": "backend",
+        "question": "¿Cuál es el método HTTP para crear un recurso?",
+        "options": [
+            "GET",
+            "POST",
+            "PUT",
+            "DELETE"
+        ],
+        "answer": "POST"
+    },
+    {
+        "id": 105,
+        "type": "backend",
+        "question": "¿Qué es MongoDB?",
+        "options": [
+            "Una base de datos SQL",
+            "Una base de datos NoSQL",
+            "Un framework",
+            "Un servidor"
+        ],
+        "answer": "Una base de datos NoSQL"
+    },
+    {
+        "id": 106,
+        "type": "backend",
+        "question": "¿Qué significa CRUD?",
+        "options": [
+            "Create Read Update Delete",
+            "Create Remove Update Download",
+            "Copy Read Update Delete",
+            "Create Read Upload Delete"
+        ],
+        "answer": "Create Read Update Delete"
+    },
+    {
+        "id": 107,
+        "type": "backend",
+        "question": "¿Cuál es el puerto por defecto de HTTP?",
+        "options": [
+            "8080",
+            "3000",
+            "80",
+            "443"
+        ],
+        "answer": "80"
+    },
+    {
+        "id": 108,
+        "type": "backend",
+        "question": "¿Qué es JWT?",
+        "options": [
+            "JavaScript Web Token",
+            "JSON Web Token",
+            "Java Web Token",
+            "Just Web Token"
+        ],
+        "answer": "JSON Web Token"
+    },
+    {
+        "id": 109,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre SQL y NoSQL?",
+        "options": [
+            "No hay diferencia",
+            "SQL es relacional, NoSQL no",
+            "NoSQL es más rápido",
+            "Son lo mismo"
+        ],
+        "answer": "SQL es relacional, NoSQL no"
+    },
+    {
+        "id": 110,
+        "type": "backend",
+        "question": "¿Qué es Middleware en Express?",
+        "options": [
+            "Software del medio",
+            "Funciones que procesan requests",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Funciones que procesan requests"
+    },
+    {
+        "id": 111,
+        "type": "backend",
+        "question": "¿Cuál es el método HTTP para actualizar completamente un recurso?",
+        "options": [
+            "POST",
+            "PATCH",
+            "PUT",
+            "UPDATE"
+        ],
+        "answer": "PUT"
+    },
+    {
+        "id": 112,
+        "type": "backend",
+        "question": "¿Qué es PostgreSQL?",
+        "options": [
+            "Una base de datos SQL",
+            "Una base de datos NoSQL",
+            "Un framework",
+            "Un servidor"
+        ],
+        "answer": "Una base de datos SQL"
+    },
+    {
+        "id": 113,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de bcrypt?",
+        "options": [
+            "Encriptar archivos",
+            "Hash de contraseñas",
+            "Comprimir datos",
+            "Validar emails"
+        ],
+        "answer": "Hash de contraseñas"
+    },
+    {
+        "id": 114,
+        "type": "backend",
+        "question": "¿Qué es una API?",
+        "options": [
+            "Application Programming Interface",
+            "Advanced Programming Integration",
+            "Application Protocol Interface",
+            "API Programming Interface"
+        ],
+        "answer": "Application Programming Interface"
+    },
+    {
+        "id": 115,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre PUT y PATCH?",
+        "options": [
+            "No hay diferencia",
+            "PUT actualiza todo, PATCH parcialmente",
+            "PATCH es más rápido",
+            "Son lo mismo"
+        ],
+        "answer": "PUT actualiza todo, PATCH parcialmente"
+    },
+    {
+        "id": 116,
+        "type": "backend",
+        "question": "¿Qué es Redis?",
+        "options": [
+            "Una base de datos SQL",
+            "Un almacén de datos en memoria",
+            "Un framework",
+            "Un servidor web"
+        ],
+        "answer": "Un almacén de datos en memoria"
+    },
+    {
+        "id": 117,
+        "type": "backend",
+        "question": "¿Cuál es el puerto por defecto de HTTPS?",
+        "options": [
+            "80",
+            "8080",
+            "443",
+            "3000"
+        ],
+        "answer": "443"
+    },
+    {
+        "id": 118,
+        "type": "backend",
+        "question": "¿Qué es Docker?",
+        "options": [
+            "Un lenguaje",
+            "Una plataforma de contenedores",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Una plataforma de contenedores"
+    },
+    {
+        "id": 119,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de CORS?",
+        "options": [
+            "Seguridad",
+            "Permitir requests cross-origin",
+            "Comprimir datos",
+            "Encriptar datos"
+        ],
+        "answer": "Permitir requests cross-origin"
+    },
+    {
+        "id": 120,
+        "type": "backend",
+        "question": "¿Qué es Mongoose?",
+        "options": [
+            "Un animal",
+            "Un ODM para MongoDB",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Un ODM para MongoDB"
+    },
+    {
+        "id": 121,
+        "type": "backend",
+        "question": "¿Cuál es el código de estado HTTP para éxito?",
+        "options": [
+            "200",
+            "404",
+            "500",
+            "301"
+        ],
+        "answer": "200"
+    },
+    {
+        "id": 122,
+        "type": "backend",
+        "question": "¿Qué es GraphQL?",
+        "options": [
+            "Una base de datos",
+            "Un lenguaje de consulta para APIs",
+            "Un framework",
+            "Un servidor"
+        ],
+        "answer": "Un lenguaje de consulta para APIs"
+    },
+    {
+        "id": 123,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre autenticación y autorización?",
+        "options": [
+            "No hay diferencia",
+            "Autenticación verifica identidad, autorización permisos",
+            "Son lo mismo",
+            "Autorización es más segura"
+        ],
+        "answer": "Autenticación verifica identidad, autorización permisos"
+    },
+    {
+        "id": 124,
+        "type": "backend",
+        "question": "¿Qué es un ORM?",
+        "options": [
+            "Object Relational Mapping",
+            "Online Resource Manager",
+            "Object Resource Model",
+            "Operational Resource Mapping"
+        ],
+        "answer": "Object Relational Mapping"
+    },
+    {
+        "id": 125,
+        "type": "backend",
+        "question": "¿Cuál es el código de estado HTTP para not found?",
+        "options": [
+            "200",
+            "404",
+            "500",
+            "301"
+        ],
+        "answer": "404"
+    },
+    {
+        "id": 126,
+        "type": "backend",
+        "question": "¿Qué es WebSocket en el backend?",
+        "options": [
+            "Un tipo de HTTP",
+            "Comunicación bidireccional en tiempo real",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Comunicación bidireccional en tiempo real"
+    },
+    {
+        "id": 127,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de environment variables?",
+        "options": [
+            "Decorar",
+            "Configurar la aplicación",
+            "Acelerar el código",
+            "Comprimir datos"
+        ],
+        "answer": "Configurar la aplicación"
+    },
+    {
+        "id": 128,
+        "type": "backend",
+        "question": "¿Qué es MySQL?",
+        "options": [
+            "Una base de datos SQL",
+            "Una base de datos NoSQL",
+            "Un framework",
+            "Un lenguaje"
+        ],
+        "answer": "Una base de datos SQL"
+    },
+    {
+        "id": 129,
+        "type": "backend",
+        "question": "¿Cuál es el código de estado HTTP para error del servidor?",
+        "options": [
+            "200",
+            "404",
+            "500",
+            "301"
+        ],
+        "answer": "500"
+    },
+    {
+        "id": 130,
+        "type": "backend",
+        "question": "¿Qué es Nginx?",
+        "options": [
+            "Una base de datos",
+            "Un servidor web",
+            "Un framework",
+            "Un lenguaje"
+        ],
+        "answer": "Un servidor web"
+    },
+    {
+        "id": 131,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de hashing?",
+        "options": [
+            "Comprimir",
+            "Convertir datos en valor fijo",
+            "Encriptar",
+            "Validar"
+        ],
+        "answer": "Convertir datos en valor fijo"
+    },
+    {
+        "id": 132,
+        "type": "backend",
+        "question": "¿Qué es Sequelize?",
+        "options": [
+            "Un framework",
+            "Un ORM para Node.js",
+            "Una base de datos",
+            "Un servidor"
+        ],
+        "answer": "Un ORM para Node.js"
+    },
+    {
+        "id": 133,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre session y cookies?",
+        "options": [
+            "No hay diferencia",
+            "Session en servidor, cookies en cliente",
+            "Son lo mismo",
+            "Cookies son más seguras"
+        ],
+        "answer": "Session en servidor, cookies en cliente"
+    },
+    {
+        "id": 134,
+        "type": "backend",
+        "question": "¿Qué es microservicios?",
+        "options": [
+            "Servicios pequeños",
+            "Arquitectura de servicios independientes",
+            "Un framework",
+            "Una base de datos"
+        ],
+        "answer": "Arquitectura de servicios independientes"
+    },
+    {
+        "id": 135,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de load balancing?",
+        "options": [
+            "Pesar datos",
+            "Distribuir carga entre servidores",
+            "Comprimir datos",
+            "Validar requests"
+        ],
+        "answer": "Distribuir carga entre servidores"
+    },
+    {
+        "id": 136,
+        "type": "backend",
+        "question": "¿Qué es Postman?",
+        "options": [
+            "Un cartero",
+            "Una herramienta para probar APIs",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Una herramienta para probar APIs"
+    },
+    {
+        "id": 137,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre HTTP y HTTPS?",
+        "options": [
+            "No hay diferencia",
+            "HTTPS es seguro con SSL/TLS",
+            "HTTP es más rápido",
+            "Son lo mismo"
+        ],
+        "answer": "HTTPS es seguro con SSL/TLS"
+    },
+    {
+        "id": 138,
+        "type": "backend",
+        "question": "¿Qué es caching?",
+        "options": [
+            "Guardar dinero",
+            "Almacenar datos temporalmente",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Almacenar datos temporalmente"
+    },
+    {
+        "id": 139,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de rate limiting?",
+        "options": [
+            "Limitar velocidad",
+            "Controlar número de requests",
+            "Comprimir datos",
+            "Validar usuarios"
+        ],
+        "answer": "Controlar número de requests"
+    },
+    {
+        "id": 140,
+        "type": "backend",
+        "question": "¿Qué es AWS?",
+        "options": [
+            "Amazon Web Services",
+            "Advanced Web System",
+            "Automatic Web Server",
+            "Application Web Service"
+        ],
+        "answer": "Amazon Web Services"
+    },
+    {
+        "id": 141,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre SQL JOIN types?",
+        "options": [
+            "No hay diferencia",
+            "INNER, LEFT, RIGHT, FULL combinan tablas diferente",
+            "Son lo mismo",
+            "JOIN es obsoleto"
+        ],
+        "answer": "INNER, LEFT, RIGHT, FULL combinan tablas diferente"
+    },
+    {
+        "id": 142,
+        "type": "backend",
+        "question": "¿Qué es API Gateway?",
+        "options": [
+            "Una puerta",
+            "Un punto de entrada para APIs",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Un punto de entrada para APIs"
+    },
+    {
+        "id": 143,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de indexing en bases de datos?",
+        "options": [
+            "Indexar libros",
+            "Mejorar velocidad de consultas",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Mejorar velocidad de consultas"
+    },
+    {
+        "id": 144,
+        "type": "backend",
+        "question": "¿Qué es Kubernetes?",
+        "options": [
+            "Un lenguaje",
+            "Un orquestador de contenedores",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Un orquestador de contenedores"
+    },
+    {
+        "id": 145,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre monolito y microservicios?",
+        "options": [
+            "No hay diferencia",
+            "Monolito es una app única, microservicios múltiples",
+            "Son lo mismo",
+            "Monolito es más moderno"
+        ],
+        "answer": "Monolito es una app única, microservicios múltiples"
+    },
+    {
+        "id": 146,
+        "type": "backend",
+        "question": "¿Qué es message queue?",
+        "options": [
+            "Una cola de mensajes",
+            "Sistema de comunicación asíncrona",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Sistema de comunicación asíncrona"
+    },
+    {
+        "id": 147,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de database migrations?",
+        "options": [
+            "Migrar datos",
+            "Versionar cambios de schema",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Versionar cambios de schema"
+    },
+    {
+        "id": 148,
+        "type": "backend",
+        "question": "¿Qué es OAuth?",
+        "options": [
+            "Un protocolo de autenticación",
+            "Un protocolo de autorización",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Un protocolo de autorización"
+    },
+    {
+        "id": 149,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre horizontal y vertical scaling?",
+        "options": [
+            "No hay diferencia",
+            "Horizontal añade servidores, vertical recursos",
+            "Son lo mismo",
+            "Vertical es mejor"
+        ],
+        "answer": "Horizontal añade servidores, vertical recursos"
+    },
+    {
+        "id": 150,
+        "type": "backend",
+        "question": "¿Qué es Apache?",
+        "options": [
+            "Una tribu",
+            "Un servidor web",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Un servidor web"
+    },
+    {
+        "id": 151,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de logging?",
+        "options": [
+            "Cortar árboles",
+            "Registrar eventos de la aplicación",
+            "Comprimir datos",
+            "Validar usuarios"
+        ],
+        "answer": "Registrar eventos de la aplicación"
+    },
+    {
+        "id": 152,
+        "type": "backend",
+        "question": "¿Qué es RabbitMQ?",
+        "options": [
+            "Un conejo",
+            "Un message broker",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Un message broker"
+    },
+    {
+        "id": 153,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre TCP y UDP?",
+        "options": [
+            "No hay diferencia",
+            "TCP es confiable, UDP rápido",
+            "Son lo mismo",
+            "UDP es mejor"
+        ],
+        "answer": "TCP es confiable, UDP rápido"
+    },
+    {
+        "id": 154,
+        "type": "backend",
+        "question": "¿Qué es CI/CD?",
+        "options": [
+            "Continuous Integration/Deployment",
+            "Code Integration/Development",
+            "Continuous Install/Deploy",
+            "Code Improvement/Delivery"
+        ],
+        "answer": "Continuous Integration/Deployment"
+    },
+    {
+        "id": 155,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de database transactions?",
+        "options": [
+            "Hacer transacciones",
+            "Garantizar atomicidad de operaciones",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Garantizar atomicidad de operaciones"
+    },
+    {
+        "id": 156,
+        "type": "backend",
+        "question": "¿Qué es Swagger?",
+        "options": [
+            "Una actitud",
+            "Una herramienta de documentación de APIs",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Una herramienta de documentación de APIs"
+    },
+    {
+        "id": 157,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre SQL INNER JOIN y LEFT JOIN?",
+        "options": [
+            "No hay diferencia",
+            "LEFT JOIN incluye filas sin match",
+            "Son lo mismo",
+            "INNER es obsoleto"
+        ],
+        "answer": "LEFT JOIN incluye filas sin match"
+    },
+    {
+        "id": 158,
+        "type": "backend",
+        "question": "¿Qué es serverless?",
+        "options": [
+            "Sin servidor",
+            "Arquitectura donde el proveedor gestiona servidores",
+            "Un framework",
+            "Una base de datos"
+        ],
+        "answer": "Arquitectura donde el proveedor gestiona servidores"
+    },
+    {
+        "id": 159,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de API versioning?",
+        "options": [
+            "Contar versiones",
+            "Mantener compatibilidad con cambios",
+            "Comprimir datos",
+            "Validar requests"
+        ],
+        "answer": "Mantener compatibilidad con cambios"
+    },
+    {
+        "id": 160,
+        "type": "backend",
+        "question": "¿Qué es Firebase?",
+        "options": [
+            "Fuego",
+            "Una plataforma de desarrollo de Google",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Una plataforma de desarrollo de Google"
+    },
+    {
+        "id": 161,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre primary key y foreign key?",
+        "options": [
+            "No hay diferencia",
+            "Primary identifica, foreign referencia",
+            "Son lo mismo",
+            "Foreign es mejor"
+        ],
+        "answer": "Primary identifica, foreign referencia"
+    },
+    {
+        "id": 162,
+        "type": "backend",
+        "question": "¿Qué es SSL/TLS?",
+        "options": [
+            "Un lenguaje",
+            "Protocolos de seguridad",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Protocolos de seguridad"
+    },
+    {
+        "id": 163,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de database normalization?",
+        "options": [
+            "Normalizar datos",
+            "Reducir redundancia",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Reducir redundancia"
+    },
+    {
+        "id": 164,
+        "type": "backend",
+        "question": "¿Qué es Elasticsearch?",
+        "options": [
+            "Un buscador",
+            "Un motor de búsqueda y analytics",
+            "Una base de datos SQL",
+            "Un framework"
+        ],
+        "answer": "Un motor de búsqueda y analytics"
+    },
+    {
+        "id": 165,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre authentication token y refresh token?",
+        "options": [
+            "No hay diferencia",
+            "Auth token expira, refresh renueva",
+            "Son lo mismo",
+            "Refresh es obsoleto"
+        ],
+        "answer": "Auth token expira, refresh renueva"
+    },
+    {
+        "id": 166,
+        "type": "backend",
+        "question": "¿Qué es sharding en bases de datos?",
+        "options": [
+            "Romper datos",
+            "Particionar datos horizontalmente",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Particionar datos horizontalmente"
+    },
+    {
+        "id": 167,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de health checks?",
+        "options": [
+            "Revisar salud",
+            "Verificar estado del servicio",
+            "Comprimir datos",
+            "Validar usuarios"
+        ],
+        "answer": "Verificar estado del servicio"
+    },
+    {
+        "id": 168,
+        "type": "backend",
+        "question": "¿Qué es Heroku?",
+        "options": [
+            "Un héroe",
+            "Una plataforma de hosting",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Una plataforma de hosting"
+    },
+    {
+        "id": 169,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre stateful y stateless?",
+        "options": [
+            "No hay diferencia",
+            "Stateful mantiene estado, stateless no",
+            "Son lo mismo",
+            "Stateless es obsoleto"
+        ],
+        "answer": "Stateful mantiene estado, stateless no"
+    },
+    {
+        "id": 170,
+        "type": "backend",
+        "question": "¿Qué es gRPC?",
+        "options": [
+            "Un protocolo RPC",
+            "Un framework de llamadas remotas",
+            "Una base de datos",
+            "Un servidor"
+        ],
+        "answer": "Un framework de llamadas remotas"
+    },
+    {
+        "id": 171,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de database replication?",
+        "options": [
+            "Replicar datos",
+            "Alta disponibilidad y redundancia",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Alta disponibilidad y redundancia"
+    },
+    {
+        "id": 172,
+        "type": "backend",
+        "question": "¿Qué es ACID en bases de datos?",
+        "options": [
+            "Un químico",
+            "Atomicity Consistency Isolation Durability",
+            "Un tipo de SQL",
+            "Un framework"
+        ],
+        "answer": "Atomicity Consistency Isolation Durability"
+    },
+    {
+        "id": 173,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre REST y SOAP?",
+        "options": [
+            "No hay diferencia",
+            "REST usa HTTP simple, SOAP XML complejo",
+            "Son lo mismo",
+            "SOAP es más moderno"
+        ],
+        "answer": "REST usa HTTP simple, SOAP XML complejo"
+    },
+    {
+        "id": 174,
+        "type": "backend",
+        "question": "¿Qué es CDN?",
+        "options": [
+            "Content Delivery Network",
+            "Code Development Network",
+            "Central Data Node",
+            "Computer Distribution Network"
+        ],
+        "answer": "Content Delivery Network"
+    },
+    {
+        "id": 175,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de connection pooling?",
+        "options": [
+            "Hacer piscina",
+            "Reutilizar conexiones de BD",
+            "Comprimir datos",
+            "Validar conexiones"
+        ],
+        "answer": "Reutilizar conexiones de BD"
+    },
+    {
+        "id": 176,
+        "type": "backend",
+        "question": "¿Qué es DynamoDB?",
+        "options": [
+            "Una base de datos SQL",
+            "Una base de datos NoSQL de AWS",
+            "Un framework",
+            "Un servidor"
+        ],
+        "answer": "Una base de datos NoSQL de AWS"
+    },
+    {
+        "id": 177,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre GET y POST?",
+        "options": [
+            "No hay diferencia",
+            "GET obtiene, POST envía datos",
+            "Son lo mismo",
+            "POST es obsoleto"
+        ],
+        "answer": "GET obtiene, POST envía datos"
+    },
+    {
+        "id": 178,
+        "type": "backend",
+        "question": "¿Qué es API rate throttling?",
+        "options": [
+            "Acelerar API",
+            "Limitar velocidad de requests",
+            "Comprimir datos",
+            "Validar API"
+        ],
+        "answer": "Limitar velocidad de requests"
+    },
+    {
+        "id": 179,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de database backup?",
+        "options": [
+            "Retroceder",
+            "Prevenir pérdida de datos",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Prevenir pérdida de datos"
+    },
+    {
+        "id": 180,
+        "type": "backend",
+        "question": "¿Qué es Lambda (AWS)?",
+        "options": [
+            "Una letra griega",
+            "Funciones serverless",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Funciones serverless"
+    },
+    {
+        "id": 181,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre synchronous y asynchronous processing?",
+        "options": [
+            "No hay diferencia",
+            "Sync bloquea, async no",
+            "Son lo mismo",
+            "Async es obsoleto"
+        ],
+        "answer": "Sync bloquea, async no"
+    },
+    {
+        "id": 182,
+        "type": "backend",
+        "question": "¿Qué es SQL injection?",
+        "options": [
+            "Una inyección",
+            "Un ataque de seguridad",
+            "Un método SQL",
+            "Un framework"
+        ],
+        "answer": "Un ataque de seguridad"
+    },
+    {
+        "id": 183,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de API documentation?",
+        "options": [
+            "Documentar código",
+            "Explicar uso de la API",
+            "Comprimir datos",
+            "Validar API"
+        ],
+        "answer": "Explicar uso de la API"
+    },
+    {
+        "id": 184,
+        "type": "backend",
+        "question": "¿Qué es Socket.io?",
+        "options": [
+            "Un socket",
+            "Una librería de WebSocket",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Una librería de WebSocket"
+    },
+    {
+        "id": 185,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre encryption y hashing?",
+        "options": [
+            "No hay diferencia",
+            "Encryption es reversible, hashing no",
+            "Son lo mismo",
+            "Hashing es obsoleto"
+        ],
+        "answer": "Encryption es reversible, hashing no"
+    },
+    {
+        "id": 186,
+        "type": "backend",
+        "question": "¿Qué es database migration rollback?",
+        "options": [
+            "Rodar hacia atrás",
+            "Revertir cambios de schema",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Revertir cambios de schema"
+    },
+    {
+        "id": 187,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de request validation?",
+        "options": [
+            "Validar usuarios",
+            "Verificar datos de entrada",
+            "Comprimir datos",
+            "Acelerar requests"
+        ],
+        "answer": "Verificar datos de entrada"
+    },
+    {
+        "id": 188,
+        "type": "backend",
+        "question": "¿Qué es pm2?",
+        "options": [
+            "Post meridiem 2",
+            "Un process manager para Node.js",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Un process manager para Node.js"
+    },
+    {
+        "id": 189,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre cookie y session storage?",
+        "options": [
+            "No hay diferencia",
+            "Cookies se envían al servidor",
+            "Son lo mismo",
+            "Session es obsoleto"
+        ],
+        "answer": "Cookies se envían al servidor"
+    },
+    {
+        "id": 190,
+        "type": "backend",
+        "question": "¿Qué es database seeding?",
+        "options": [
+            "Plantar semillas",
+            "Poblar BD con datos iniciales",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Poblar BD con datos iniciales"
+    },
+    {
+        "id": 191,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de error handling?",
+        "options": [
+            "Manejar errores",
+            "Prevenir crashes y dar feedback",
+            "Comprimir errores",
+            "Validar código"
+        ],
+        "answer": "Prevenir crashes y dar feedback"
+    },
+    {
+        "id": 192,
+        "type": "backend",
+        "question": "¿Qué es Prisma?",
+        "options": [
+            "Un prisma",
+            "Un ORM moderno",
+            "Una base de datos",
+            "Un servidor"
+        ],
+        "answer": "Un ORM moderno"
+    },
+    {
+        "id": 193,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre callback y promise?",
+        "options": [
+            "No hay diferencia",
+            "Promise maneja async mejor",
+            "Son lo mismo",
+            "Callback es mejor"
+        ],
+        "answer": "Promise maneja async mejor"
+    },
+    {
+        "id": 194,
+        "type": "backend",
+        "question": "¿Qué es API pagination?",
+        "options": [
+            "Paginar libros",
+            "Dividir resultados en páginas",
+            "Comprimir datos",
+            "Validar API"
+        ],
+        "answer": "Dividir resultados en páginas"
+    },
+    {
+        "id": 195,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de database indexes?",
+        "options": [
+            "Indexar",
+            "Acelerar búsquedas",
+            "Comprimir datos",
+            "Validar datos"
+        ],
+        "answer": "Acelerar búsquedas"
+    },
+    {
+        "id": 196,
+        "type": "backend",
+        "question": "¿Qué es Nest.js?",
+        "options": [
+            "Un nido",
+            "Un framework de Node.js",
+            "Una base de datos",
+            "Un bundler"
+        ],
+        "answer": "Un framework de Node.js"
+    },
+    {
+        "id": 197,
+        "type": "backend",
+        "question": "¿Cuál es la diferencia entre shallow copy y deep copy?",
+        "options": [
+            "No hay diferencia",
+            "Deep copy copia todo recursivamente",
+            "Son lo mismo",
+            "Shallow es mejor"
+        ],
+        "answer": "Deep copy copia todo recursivamente"
+    },
+    {
+        "id": 198,
+        "type": "backend",
+        "question": "¿Qué es API timeout?",
+        "options": [
+            "Tiempo fuera",
+            "Límite de tiempo para respuesta",
+            "Comprimir tiempo",
+            "Validar tiempo"
+        ],
+        "answer": "Límite de tiempo para respuesta"
+    },
+    {
+        "id": 199,
+        "type": "backend",
+        "question": "¿Cuál es el propósito de database constraints?",
+        "options": [
+            "Constreñir",
+            "Garantizar integridad de datos",
+            "Comprimir datos",
+            "Validar queries"
+        ],
+        "answer": "Garantizar integridad de datos"
+    },
+    {
+        "id": 200,
+        "type": "backend",
+        "question": "¿Qué es Deno?",
+        "options": [
+            "Un dinosaurio",
+            "Un runtime moderno de JavaScript",
+            "Una base de datos",
+            "Un framework"
+        ],
+        "answer": "Un runtime moderno de JavaScript"
+    }
+]
